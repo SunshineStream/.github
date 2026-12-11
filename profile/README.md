@@ -17,17 +17,16 @@ It is a project organization under [LizardByte](https://github.com/LizardByte), 
 | Repository                                                             | Purpose                                                 | Status         |
 | ---------------------------------------------------------------------- | ------------------------------------------------------- | -------------- |
 | [Sunshine](https://github.com/SunshineStream/Sunshine)                 | Self-hosted game stream host for Moonlight              | Active         |
+| [Sunshine-client](https://github.com/SunshineStream/Sunshine-client)   | Official Sunshine game streaming client                 | In development |
 | [awesome-sunshine](https://github.com/SunshineStream/awesome-sunshine) | Sunshine tools, scripts, guides, and companion software | Active         |
-| [Moonlight-XboxOG](https://github.com/SunshineStream/Moonlight-XboxOG) | Moonlight client for the original Xbox                  | In development |
-| [One](https://github.com/SunshineStream/One)                           | Client project in early development                     | In development |
 
 ## Get started
 
 - [Sunshine website](https://sunshine.lizardbyte.dev/)
 - [Download Sunshine](https://github.com/SunshineStream/Sunshine/releases/latest)
 - [Sunshine documentation](https://docs.lizardbyte.dev/projects/sunshine/latest/)
+- [Sunshine-client documentation](https://docs.lizardbyte.dev/projects/sunshine-client/latest/)
 - [Explore awesome-sunshine](https://github.com/SunshineStream/awesome-sunshine)
-- [Moonlight-XboxOG documentation](https://docs.lizardbyte.dev/projects/moonlight-xboxog/latest/)
 
 ---
 
